@@ -163,3 +163,9 @@ console.log('High Salary Employee Count:', highSalaryCount);
  * implicitly returns undefined, which becomes
  * the accumulator for the next iteration.
  */
+
+// Calculate the total salary of all employees
+
+const totalSalary = employees.reduce((total, employee) => total + employee.salary, 0);
+
+console.log('Total Salary of All Employees:', totalSalary);

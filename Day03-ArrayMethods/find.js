@@ -121,3 +121,20 @@ const result = numbers.find((number) => {
 console.log('final result: ', result);
 
 // filter returns 20, 30
+
+// Find the employee whose salary is exactly ₹75,000.
+
+const employeeWithExactSalary = employees.find((employee) => {
+    return employee.salary === 75000;
+});
+
+console.log('Employee with exact salary of ₹75,000:', employeeWithExactSalary);
+
+// Find the first employee belonging to the IT department.
+
+const firstITEmployeeUsingFind = employees.find((employee) => {
+    return employee.department === 'IT';
+});
+
+console.log('First IT Department Employee:', firstITEmployeeUsingFind);
+

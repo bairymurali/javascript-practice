@@ -85,3 +85,9 @@ const employeeAnnualSalaries = employees.map((employee) => {
 // to preserve its structure in the console.
 
 console.log('Employee Annual Salary Details:', employeeAnnualSalaries);
+
+// Extract all employee names
+
+const employeeNames = employeeAnnualSalaries.map((employee) => employee.name);
+
+console.log('Employee Names:', employeeNames);

@@ -78,3 +78,10 @@ const itEmployees = employees.filter((employee) => {
 console.log('Eligible Employees:', eligibleEmployees);
 console.log('High Salary Employees:', highSalaryEmployees);
 console.log('IT Department Employees:', itEmployees);
+
+// Retrieve employees earning above ₹60,000
+
+const employeesAbove60k = employees.filter(employee => employee.salary > 60000);
+
+console.log('Employees earning above ₹60,000:', employeesAbove60k);
+
