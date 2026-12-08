@@ -27,3 +27,4 @@ console.log("Is there any employee earning more than ₹85,000? ", hasVeryHighSa
 const hasSalesDepartmentEmployee = employees.some(emp => emp.department === "Sales");
 
 console.log("Is there any employee in the Sales department? ", hasSalesDepartmentEmployee); 
+

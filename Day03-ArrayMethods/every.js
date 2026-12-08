@@ -15,3 +15,4 @@ console.log("Are all employees earning more than ₹40,000? ", allAbove40000);
 const allInITDepartment = employees.every(emp => emp.department === "IT");
 
 console.log("Are all employees in the IT department? ", allInITDepartment);
+
