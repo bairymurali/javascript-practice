@@ -15,7 +15,7 @@ firstContact.Salary = 65000;
 console.log(firstContact.Salary);
 
 const updatedContacts = contacts.map(contact => {
-    if (contact.Name == "David Peter") {
+    if (contact.Id == "C002") {
         return {
             ...contact,
             Department: "Salesforce"
